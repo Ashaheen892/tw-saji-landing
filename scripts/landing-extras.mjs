@@ -8,7 +8,7 @@ const SPEC = {
   waMessage: ["أبي أسأل عن المقاس والقماش", "I want to ask about the size and the fabric"],
   topLabel: ["أعلى", "Top"],
   phone: "01153958512",
-  email: "hello@saji-tech.com",
+  email: "",
   partnerMark: false,
   stat: {
     key: "1f6a2c84-7b15-4e30-8d41-a9c3e5b70f12",
@@ -54,62 +54,23 @@ const SPEC = {
 export function applyLandingExtras(ctx) {
   const { components, catalog, templates, L, text, color, sw, drop, line, collection, image, url, scheme, KEY } = ctx;
   const spec = SPEC;
-  const footer = components.find((item) => item.name === "edit-footer");
-  if (footer && !footer.fields.some((field) => field.id === "show_whatsapp")) {
-    const sides = [["start", "بداية السطر", KEY.dockStart], ["end", "نهاية السطر", KEY.dockEnd]];
-    const dock = [
-      line("dock-line"),
-      sw("show_whatsapp", "زر واتساب ثابت", true, "يبقى ظاهراً أثناء تمرير الصفحة."),
-      text("whatsapp_number", "رقم واتساب", "201153958512", { multilang: false, desc: "بالصيغة الدولية بدون + أو مسافات." }),
-      text("whatsapp_message", "رسالة واتساب الجاهزة", L(...spec.waMessage)),
-      color("whatsapp_bg", "خلفية زر واتساب", spec.waBg),
-      color("whatsapp_ink", "لون أيقونة واتساب", spec.waInk),
-      drop("whatsapp_side", "جهة زر واتساب", sides, "start", "إذا اخترت الجهة نفسها لزر الرجوع، يُرفع واتساب فوقه حتى لا يتداخلا."),
-    ];
-    if (!spec.hasTop) {
-      dock.push(
-        sw("show_top", "زر العودة للأعلى", true, "يبقى ثابتاً أثناء التمرير، في الجهة المقابلة لواتساب."),
-        text("top_label", "نص زر العودة", L(...spec.topLabel), { max: 24 }),
-      );
-    }
-    dock.push(
-      color("top_bg", "خلفية زر العودة", spec.topBg),
-      color("top_ink", "لون زر العودة", spec.topInk),
-      drop("top_side", "جهة زر العودة", sides, "end", "الافتراضي نهاية السطر، مقابل زر واتساب."),
-    );
-    const at = footer.fields.findIndex((field) => field.id === "bg_color");
-    footer.fields.splice(at < 0 ? footer.fields.length : at, 0, ...dock);
-  }
 
   if (!components.some((item) => item.name === "figure-row")) {
     const made = blocks({ L, text, color, collection, image, url, scheme, sw, spec });
-    const index = components.findIndex((item) => item.name === "edit-footer");
-    components.splice(index < 0 ? components.length : index, 0, ...made);
+    components.push(...made);
     if (spec.schemeMode === "after") made.forEach((item) => item.fields.push(scheme()));
   }
 
   if (Array.isArray(catalog)) {
     const names = ["figure-row", "brand-wall", "credit-cards", "contact-index"];
-    const at = catalog.indexOf("edit-footer");
-    names.slice().reverse().forEach((name) => {
-      if (!catalog.includes(name)) catalog.splice(at < 0 ? catalog.length : at, 0, name);
+    names.slice().forEach((name) => {
+      if (!catalog.includes(name)) catalog.push(name);
     });
   }
 
   const required = ["figure-row", "brand-wall", "credit-cards", "contact-index"];
   for (const template of templates) {
-    const next = [];
-    let added = false;
-    for (const entry of template.order) {
-      const name = Array.isArray(entry) ? entry[0] : entry;
-      if (name === "edit-footer" && !added) {
-        next.push(...required);
-        added = true;
-      }
-      next.push(entry);
-    }
-    if (!added) next.push(...required);
-    template.order = next;
+    template.order = [...template.order, ...required];
   }
 }
 

@@ -59,7 +59,12 @@ export async function fetchLandingProduct(): Promise<Record<string, any> | null>
 
 export function money(amount: number): string {
   const api = (window as any).Salla;
-  return api?.money ? api.money(amount) : String(amount);
+  const raw = api?.money ? String(api.money(amount)) : String(amount);
+  if (!/[<&]/.test(raw)) return raw;
+  const riyal = /sicon-sar/.test(raw);
+  const label = raw.replace(/<[^>]*>/g, " ").replace(/&#?\w+;/g, " ").replace(/\s+/g, " ").trim();
+  if (!riyal) return label;
+  return `${label} ${document.documentElement.lang?.startsWith("en") ? "SAR" : "\u0631.\u0633"}`;
 }
 
 export function mainButton(): { text: string; url: string } {
@@ -90,21 +95,6 @@ export function renderCta(labelValue: unknown, fallbackUrl = "", ghost = false) 
   const href = (isLandingPage() && pageMode() === "promotion" ? mainButton().url : "") || fallbackUrl;
   if (!href) return html`<button type="button" class=${cls} @click=${() => openCheckout()}>${label}</button>`;
   return html`<a class=${cls} href=${href}>${label}</a>`;
-}
-
-export function applyTone(mode: "light" | "dark"): void {
-  document.documentElement.classList.remove("rw-mode-light", "rw-mode-dark");
-  document.documentElement.classList.add(mode === "dark" ? "rw-mode-dark" : "rw-mode-light");
-  try {
-    localStorage.setItem("rw-landing-tone", mode);
-  } catch {
-    /* private mode */
-  }
-  window.dispatchEvent(new CustomEvent("rw-tone"));
-}
-
-export function currentTone(): "light" | "dark" {
-  return document.documentElement.classList.contains("rw-mode-dark") ? "dark" : "light";
 }
 
 export function schemeOf(cfg: Record<string, any>): string {

@@ -97,8 +97,11 @@ async function fetchProduct(id) {
 }
 __name(fetchProduct, "fetchProduct");
 function money(amount) {
-  const api = window.Salla;
-  return api != null && api.money ? api.money(amount) : String(amount);
+  var _a;
+  const api = window.Salla, raw = api != null && api.money ? String(api.money(amount)) : String(amount);
+  if (!/[<&]/.test(raw)) return raw;
+  const riyal = /sicon-sar/.test(raw), label = raw.replace(/<[^>]*>/g, " ").replace(/&#?\w+;/g, " ").replace(/\s+/g, " ").trim();
+  return riyal ? `${label} ${(_a = document.documentElement.lang) != null && _a.startsWith("en") ? "SAR" : "ر.س"}` : label;
 }
 __name(money, "money");
 function mainButton() {
@@ -164,9 +167,8 @@ html[data-lp-editing="0"] .rw-empty, html[data-lp-editing="0"] .rw-hint { displa
 .component-card:has(> .rw-host:not(:empty)) { min-height: 0; }
 .rw-block { ${LIGHT}
   display: block; width: 100%; box-sizing: border-box; font-family: var(--font-main, inherit); color: var(--rw-text); background: var(--rw-section-bg, var(--rw-surface)); }
-.rw-block.rw-dark, html.rw-mode-dark .rw-block.rw-auto { ${DARK} }
+.rw-block.rw-dark { ${DARK} }
 .rw-block.rw-light { ${LIGHT} }
-@media (prefers-color-scheme: dark) { html:not(.rw-mode-light) .rw-block.rw-auto { ${DARK} } }
 .rw-block *, .rw-block *::before, .rw-block *::after { box-sizing: border-box; }
 .rw-block img { display: block; max-width: 100%; }
 .rw-block h2, .rw-block h3, .rw-block p, .rw-block ul { margin: 0; padding: 0; }
