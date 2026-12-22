@@ -1,0 +1,1346 @@
+{
+ "baby": {
+  "id": 123732221,
+  "ar": "مجموعة الأطفال الرضّع",
+  "items": [
+   {
+    "f": "baby-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة الأطفال الرضّع على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Baby pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "baby-2.jpg",
+    "tar": "قالب مهد",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Mahd template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "baby-3.jpg",
+    "tar": "قالب حنان",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Hanan template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "baby-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "baby-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي مهد وحنان",
+    "ten": "All sections",
+    "den": "A full look at the Mahd and Hanan sections"
+   },
+   {
+    "f": "baby-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "وعد القماش، صندوق الهدية، ساعات النوم",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "beauty": {
+  "id": 1569940329,
+  "ar": "مجموعة التجميل",
+  "items": [
+   {
+    "f": "beauty-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة التجميل على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Beauty Collection pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "beauty-2.jpg",
+    "tar": "قالب غلاف",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Ghilaf template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "beauty-3.jpg",
+    "tar": "قالب لمسة",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Lamsa template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "beauty-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "beauty-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي غلاف ولمسة",
+    "ten": "All sections",
+    "den": "A full look at the Ghilaf and Lamsa sections"
+   },
+   {
+    "f": "beauty-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "كبسولات الروتين، الأطقم، الروتين بالترتيب",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "bikes": {
+  "id": 1462770349,
+  "ar": "مجموعة الدراجات",
+  "items": [
+   {
+    "f": "bikes-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة الدراجات على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Bicycles pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "bikes-2.jpg",
+    "tar": "قالب دوّاسة",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Dawwasa template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "bikes-3.jpg",
+    "tar": "قالب مسار",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Masar template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "bikes-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "bikes-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي دوّاسة ومسار",
+    "ten": "All sections",
+    "den": "A full look at the Dawwasa and Masar sections"
+   },
+   {
+    "f": "bikes-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "اختر التضاريس، حاسبة التوفير، عدّاد المسافة",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "camping": {
+  "id": 981140378,
+  "ar": "مجموعة التخييم",
+  "items": [
+   {
+    "f": "camping-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة التخييم على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Camping pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "camping-2.jpg",
+    "tar": "قالب براري",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Barari template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "camping-3.jpg",
+    "tar": "قالب مخيم",
+    "dar": "صفحة أقصر من 12 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Mukhayyam template",
+    "den": "A shorter page with 12 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "camping-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "camping-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي براري ومخيم",
+    "ten": "All sections",
+    "den": "A full look at the Barari and Mukhayyam sections"
+   },
+   {
+    "f": "camping-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "جهّز عدتك، مقاس الخيمة، أماكن التخييم",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "candles": {
+  "id": 168498506,
+  "ar": "مجموعة الشموع المعطّرة",
+  "items": [
+   {
+    "f": "candles-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة الشموع المعطّرة على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Scented Candles pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "candles-2.jpg",
+    "tar": "قالب فتيلة",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Fateela template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "candles-3.jpg",
+    "tar": "قالب وهج",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Wahaj template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "candles-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "candles-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي فتيلة ووهج",
+    "ten": "All sections",
+    "den": "A full look at the Fateela and Wahaj sections"
+   },
+   {
+    "f": "candles-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "هرم الرائحة، ملصق باسمك، أختام الشمع",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "cleaning": {
+  "id": 1769341495,
+  "ar": "مجموعة المنظفات",
+  "items": [
+   {
+    "f": "cleaning-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة المنظفات على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Cleaning pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "cleaning-2.jpg",
+    "tar": "قالب نقاء",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Naqaa template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "cleaning-3.jpg",
+    "tar": "قالب لمعان",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Lamaan template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "cleaning-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "cleaning-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي نقاء ولمعان",
+    "ten": "All sections",
+    "den": "A full look at the Naqaa and Lamaan sections"
+   },
+   {
+    "f": "cleaning-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "دليل البقع، حاسبة التخفيف، عدّة كل غرفة",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "coffee": {
+  "id": 1175342509,
+  "ar": "مجموعة القهوة",
+  "items": [
+   {
+    "f": "coffee-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة القهوة على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Coffee Group pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "coffee-2.jpg",
+    "tar": "قالب القهوة",
+    "dar": "صفحة هبوط كاملة من 13 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Qahwa template",
+    "den": "A full landing page with 13 sections, from hero to quick contact"
+   },
+   {
+    "f": "coffee-3.jpg",
+    "tar": "قالب الكيس",
+    "dar": "صفحة أقصر من 8 أقسام توصل الزائر إلى الطلب أسرع",
+    "ten": "Kis template",
+    "den": "A shorter page with 8 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "coffee-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "coffee-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي القهوة والكيس",
+    "ten": "All sections",
+    "den": "A full look at the Qahwa and Kis sections"
+   },
+   {
+    "f": "coffee-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "طلب الكيس، حاسبة التحضير، مقياس التحميص",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "dates": {
+  "id": 1936613894,
+  "ar": "مجموعة التمور",
+  "items": [
+   {
+    "f": "dates-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة التمور على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Dates Collection pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "dates-2.jpg",
+    "tar": "قالب القصيم",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Qassim template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "dates-3.jpg",
+    "tar": "قالب الموسم",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Mawsim template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "dates-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "dates-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي القصيم والموسم",
+    "ten": "All sections",
+    "den": "A full look at the Qassim and Mawsim sections"
+   },
+   {
+    "f": "dates-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "ركّب صندوقك، خصم الكميات، أرقام المزرعة",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "fishing": {
+  "id": 956700135,
+  "ar": "مجموعة معدات الصيد",
+  "items": [
+   {
+    "f": "fishing-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة معدات الصيد على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Fishing Gear pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "fishing-2.jpg",
+    "tar": "قالب صنّارة",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Sannara template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "fishing-3.jpg",
+    "tar": "قالب مرسى",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Marsa template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "fishing-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "fishing-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي صنّارة ومرسى",
+    "ten": "All sections",
+    "den": "A full look at the Sannara and Marsa sections"
+   },
+   {
+    "f": "fishing-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "مقياس العمق، خطة الصيد، قوة الخيط",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "flowers": {
+  "id": 477168340,
+  "ar": "مجموعة الورد",
+  "items": [
+   {
+    "f": "flowers-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة الورد على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Flowers pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "flowers-2.jpg",
+    "tar": "قالب ورد",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Ward template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "flowers-3.jpg",
+    "tar": "قالب باقة",
+    "dar": "صفحة أقصر من 12 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Baqa template",
+    "den": "A shorter page with 12 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "flowers-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "flowers-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي ورد وباقة",
+    "ten": "All sections",
+    "den": "A full look at the Ward and Baqa sections"
+   },
+   {
+    "f": "flowers-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "صمّم باقتك، صور الباقات من العملاء، مزارع الورد",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "furniture": {
+  "id": 781738188,
+  "ar": "مجموعة الأثاث",
+  "items": [
+   {
+    "f": "furniture-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة الأثاث على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Furniture Collection pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "furniture-2.jpg",
+    "tar": "قالب مساحة",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Masaha template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "furniture-3.jpg",
+    "tar": "قالب زاوية",
+    "dar": "صفحة أقصر من 12 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Zawiya template",
+    "den": "A shorter page with 12 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "furniture-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "furniture-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي مساحة وزاوية",
+    "ten": "All sections",
+    "den": "A full look at the Masaha and Zawiya sections"
+   },
+   {
+    "f": "furniture-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "كوّن الطقم، طلب القطعة، لوحة الأقمشة",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "gaming": {
+  "id": 860626289,
+  "ar": "مجموعة الألعاب الإلكترونية",
+  "items": [
+   {
+    "f": "gaming-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة الألعاب الإلكترونية على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Gaming pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "gaming-2.jpg",
+    "tar": "قالب ليفل",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Level template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "gaming-3.jpg",
+    "tar": "قالب تحدي",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Tahaddi template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "gaming-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "gaming-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي ليفل وتحدي",
+    "ten": "All sections",
+    "den": "A full look at the Level and Tahaddi sections"
+   },
+   {
+    "f": "gaming-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "المواجهة، سباق الاستجابة، عدّاد الإصدار",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "grooming": {
+  "id": 1812010116,
+  "ar": "مجموعة العناية بالرجل",
+  "items": [
+   {
+    "f": "grooming-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة العناية بالرجل على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Men's Grooming pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "grooming-2.jpg",
+    "tar": "قالب موس",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Mous template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "grooming-3.jpg",
+    "tar": "قالب صالون",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Salon template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "grooming-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "grooming-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي موس وصالون",
+    "ten": "All sections",
+    "den": "A full look at the Mous and Salon sections"
+   },
+   {
+    "f": "grooming-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "قبل وبعد، لحية تناسب وجهك، روتينك اليومي",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "honey": {
+  "id": 1715936750,
+  "ar": "مجموعة العسل",
+  "items": [
+   {
+    "f": "honey-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة العسل على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Honey pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "honey-2.jpg",
+    "tar": "قالب شهد",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Shahd template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "honey-3.jpg",
+    "tar": "قالب رحيق",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Raheeq template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "honey-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "honey-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي شهد ورحيق",
+    "ten": "All sections",
+    "den": "A full look at the Shahd and Raheeq sections"
+   },
+   {
+    "f": "honey-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "أنواع العسل، أرقام الشهد، ملصقات الآراء",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "luggage": {
+  "id": 356654219,
+  "ar": "مجموعة حقائب السفر",
+  "items": [
+   {
+    "f": "luggage-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة حقائب السفر على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Luggage pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "luggage-2.jpg",
+    "tar": "قالب رحلة",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Rihla template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "luggage-3.jpg",
+    "tar": "قالب حقيبة",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Haqiba template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "luggage-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "luggage-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي رحلة وحقيبة",
+    "ten": "All sections",
+    "den": "A full look at the Rihla and Haqiba sections"
+   },
+   {
+    "f": "luggage-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "نقاط المزايا، لوحة الرحلة، جهّز الشنطة",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "meat": {
+  "id": 52172577,
+  "ar": "مجموعة الملاحم واللحوم",
+  "items": [
+   {
+    "f": "meat-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة الملاحم واللحوم على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Butcher And Meat pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "meat-2.jpg",
+    "tar": "قالب الجزّار",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Jazzar template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "meat-3.jpg",
+    "tar": "قالب مشاوي",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Mashawi template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "meat-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "meat-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي الجزّار ومشاوي",
+    "ten": "All sections",
+    "den": "A full look at the Jazzar and Mashawi sections"
+   },
+   {
+    "f": "meat-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "ثلاجة العرض، حاسبة حفلة الشواء، كلام السفرة",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "mobile": {
+  "id": 907483102,
+  "ar": "مجموعة إكسسوارات الجوال",
+  "items": [
+   {
+    "f": "mobile-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة إكسسوارات الجوال على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Mobile Accessories pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "mobile-2.jpg",
+    "tar": "قالب شحنة",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Shahna template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "mobile-3.jpg",
+    "tar": "قالب برق",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Barq template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "mobile-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "mobile-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي شحنة وبرق",
+    "ten": "All sections",
+    "den": "A full look at the Shahna and Barq sections"
+   },
+   {
+    "f": "mobile-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "ألوان الكفرات، ركّب طقمك، حاسبة وقت الشحن",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "music": {
+  "id": 1695684219,
+  "ar": "مجموعة الآلات الموسيقية",
+  "items": [
+   {
+    "f": "music-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة الآلات الموسيقية على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Musical Instruments pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "music-2.jpg",
+    "tar": "قالب مقام",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Maqam template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "music-3.jpg",
+    "tar": "قالب وتر",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Watar template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "music-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "music-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي مقام ووتر",
+    "ten": "All sections",
+    "den": "A full look at the Maqam and Watar sections"
+   },
+   {
+    "f": "music-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "الدوزان، إيجار أم شراء، ملصقات الأسطوانة",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "nasaq": {
+  "id": 1963543626,
+  "ar": "مجموعات العبايات",
+  "items": [
+   {
+    "f": "nasaq-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعات العبايات على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Abaya Collections pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "nasaq-2.jpg",
+    "tar": "قالب نَسَق",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Nasaq template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "nasaq-3.jpg",
+    "tar": "قالب وصل",
+    "dar": "صفحة أقصر من 9 أقسام توصل الزائر إلى الطلب أسرع",
+    "ten": "Wasl template",
+    "den": "A shorter page with 9 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "nasaq-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "nasaq-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي نَسَق ووصل",
+    "ten": "All sections",
+    "den": "A full look at the Nasaq and Wasl sections"
+   },
+   {
+    "f": "nasaq-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "عباية الموسم، شبكة القصّات، بيوت القماش",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "perfume": {
+  "id": 2073911343,
+  "ar": "مجموعة العطور",
+  "items": [
+   {
+    "f": "perfume-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة العطور على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Perfume Collection pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "perfume-2.jpg",
+    "tar": "قالب النَّدّ",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Nadd template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "perfume-3.jpg",
+    "tar": "قالب أثر",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Athar template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "perfume-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "perfume-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي النَّدّ وأثر",
+    "ten": "All sections",
+    "den": "A full look at the Nadd and Athar sections"
+   },
+   {
+    "f": "perfume-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "اختيار القارورة، مقياس الثبات، عرض القارورة",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "prints": {
+  "id": 418189592,
+  "ar": "مجموعة الطباعة حسب الطلب",
+  "items": [
+   {
+    "f": "prints-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة الطباعة حسب الطلب على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Custom Prints pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "prints-2.jpg",
+    "tar": "قالب مطبعة",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Matbaa template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "prints-3.jpg",
+    "tar": "قالب حبر",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Hibr template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "prints-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "prints-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي مطبعة وحبر",
+    "ten": "All sections",
+    "den": "A full look at the Matbaa and Hibr sections"
+   },
+   {
+    "f": "prints-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "منتجات للطباعة، دوائر الحبر، صمّم تيشيرتك",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "saji": {
+  "id": 1892884880,
+  "ar": "مجموعة ساجي",
+  "items": [
+   {
+    "f": "saji-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة ساجي على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Saji Collection pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "saji-2.jpg",
+    "tar": "قالب وضوح",
+    "dar": "صفحة هبوط كاملة من 10 أقسام، من السلايدر حتى التواصل السريع",
+    "ten": "Wuduh template",
+    "den": "A full landing page with 10 sections, from slider to quick contact"
+   },
+   {
+    "f": "saji-3.jpg",
+    "tar": "قالب زخم",
+    "dar": "صفحة من 10 أقسام بتصميم وترتيب مختلفين",
+    "ten": "Zakham template",
+    "den": "A page with 10 sections, a different design and order"
+   },
+   {
+    "f": "saji-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "saji-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي وضوح وزخم",
+    "ten": "All sections",
+    "den": "A full look at the Wuduh and Zakham sections"
+   },
+   {
+    "f": "saji-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "الصفحة الأخيرة، فيديو افتتاحي، لوحة العرض",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "sleep": {
+  "id": 1340608949,
+  "ar": "مجموعة المراتب والنوم",
+  "items": [
+   {
+    "f": "sleep-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة المراتب والنوم على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Mattresses And Sleep pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "sleep-2.jpg",
+    "tar": "قالب سُبات",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Subat template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "sleep-3.jpg",
+    "tar": "قالب غيمة",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Ghaima template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "sleep-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "sleep-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي سُبات وغيمة",
+    "ten": "All sections",
+    "den": "A full look at the Subat and Ghaima sections"
+   },
+   {
+    "f": "sleep-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "حاسبة دورات النوم، طبقات المرتبة، نجوم الأرقام",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "spices": {
+  "id": 1214062376,
+  "ar": "مجموعة البهارات والعطارة",
+  "items": [
+   {
+    "f": "spices-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة البهارات والعطارة على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Spices pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "spices-2.jpg",
+    "tar": "قالب عطّار",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Attar template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "spices-3.jpg",
+    "tar": "قالب بهار",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Bahar template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "spices-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "spices-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي عطّار وبهار",
+    "ten": "All sections",
+    "den": "A full look at the Attar and Bahar sections"
+   },
+   {
+    "f": "spices-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "ميزان البهارات، اصنع خلطتك، أكياس المصادر",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "sports": {
+  "id": 671370471,
+  "ar": "مجموعة الرياضة",
+  "items": [
+   {
+    "f": "sports-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة الرياضة على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Sports Collection pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "sports-2.jpg",
+    "tar": "قالب قوّة",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Quwa template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "sports-3.jpg",
+    "tar": "قالب خطة",
+    "dar": "صفحة أقصر من 10 أقسام توصل الزائر إلى الطلب أسرع",
+    "ten": "Khutta template",
+    "den": "A shorter page with 10 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "sports-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "sports-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي قوّة وخطة",
+    "ten": "All sections",
+    "den": "A full look at the Quwa and Khutta sections"
+   },
+   {
+    "f": "sports-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "شبكة المنتجات، حاسبة الخطة، التكرار الأخير",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "stationery": {
+  "id": 2136481733,
+  "ar": "مجموعة القرطاسية",
+  "items": [
+   {
+    "f": "stationery-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة القرطاسية على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Stationery pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "stationery-2.jpg",
+    "tar": "قالب دفتر",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Daftar template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "stationery-3.jpg",
+    "tar": "قالب قلم",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Qalam template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "stationery-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "stationery-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي دفتر وقلم",
+    "ten": "All sections",
+    "den": "A full look at the Daftar and Qalam sections"
+   },
+   {
+    "f": "stationery-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "ما في الصندوق، أنواع الورق، اسمك على الغلاف",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "tea": {
+  "id": 540351024,
+  "ar": "مجموعة الشاي",
+  "items": [
+   {
+    "f": "tea-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة الشاي على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Tea pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "tea-2.jpg",
+    "tar": "قالب استكانة",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Istikana template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "tea-3.jpg",
+    "tar": "قالب دلّة",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Dallah template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "tea-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "tea-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي استكانة ودلّة",
+    "ten": "All sections",
+    "den": "A full look at the Istikana and Dallah sections"
+   },
+   {
+    "f": "tea-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "ركّب كوبك، ارتفاع المزارع، عجلة النكهة",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ },
+ "watches": {
+  "id": 307437154,
+  "ar": "مجموعة الساعات",
+  "items": [
+   {
+    "f": "watches-1.jpg",
+    "tar": "غلاف المجموعة",
+    "dar": "صفحات مجموعة الساعات على الكمبيوتر والجوال والتابلت",
+    "ten": "Collection cover",
+    "den": "The Watches pages on desktop, mobile and tablet"
+   },
+   {
+    "f": "watches-2.jpg",
+    "tar": "قالب وقت",
+    "dar": "صفحة هبوط كاملة من 14 قسماً، من الواجهة حتى التواصل السريع",
+    "ten": "Waqt template",
+    "den": "A full landing page with 14 sections, from hero to quick contact"
+   },
+   {
+    "f": "watches-3.jpg",
+    "tar": "قالب عقرب",
+    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "ten": "Aqrab template",
+    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+   },
+   {
+    "f": "watches-4.jpg",
+    "tar": "عرض الجوال",
+    "dar": "القالبان كما يظهران على شاشة الجوال",
+    "ten": "Mobile view",
+    "den": "Both templates as they appear on a phone"
+   },
+   {
+    "f": "watches-5.jpg",
+    "tar": "كل الأقسام",
+    "dar": "نظرة كاملة على أقسام قالبي وقت وعقرب",
+    "ten": "All sections",
+    "den": "A full look at the Waqt and Aqrab sections"
+   },
+   {
+    "f": "watches-6.jpg",
+    "tar": "أقسام مميزة",
+    "dar": "أنواع الحركة، ورقة المواصفات، أرقام الوقت",
+    "ten": "Featured sections",
+    "den": "Three sections made for this collection"
+   }
+  ]
+ }
+}
