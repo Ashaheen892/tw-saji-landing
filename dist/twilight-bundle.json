@@ -3676,16 +3676,18 @@
             "path": "templates.wuduh",
             "category_id": "",
             "primary_color": "#2457c5",
-            "thumbnail": "",
-            "is_default": true
+            "thumbnail": "templates-thumbs/846b8092-8d09-493a-a59e-4485260dd34c.jpg",
+            "is_default": true,
+            "public_preview_url": "https://salla.design/preview/s/ep2gc1db0igv/wuduh"
         },
         {
             "id": "f4a1ec56-5f6a-4683-ab2d-9f25426104e6",
             "path": "templates.zakham",
             "category_id": "",
             "primary_color": "#0f6e6a",
-            "thumbnail": "",
-            "is_default": false
+            "thumbnail": "templates-thumbs/f4a1ec56-5f6a-4683-ab2d-9f25426104e6.jpg",
+            "is_default": false,
+            "public_preview_url": "https://salla.design/preview/s/ep2gc1db0igv/zakham"
         }
     ]
 }
