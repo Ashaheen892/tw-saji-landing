@@ -4,7 +4,7 @@
   "ar": "مجموعة الأطفال الرضّع",
   "items": [
    {
-    "f": "baby-1.jpg",
+    "f": "baby-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة الأطفال الرضّع على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -52,7 +52,7 @@
   "ar": "مجموعة التجميل",
   "items": [
    {
-    "f": "beauty-1.jpg",
+    "f": "beauty-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة التجميل على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -100,7 +100,7 @@
   "ar": "مجموعة الدراجات",
   "items": [
    {
-    "f": "bikes-1.jpg",
+    "f": "bikes-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة الدراجات على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -148,7 +148,7 @@
   "ar": "مجموعة التخييم",
   "items": [
    {
-    "f": "camping-1.jpg",
+    "f": "camping-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة التخييم على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -164,9 +164,9 @@
    {
     "f": "camping-3.jpg",
     "tar": "قالب مخيم",
-    "dar": "صفحة أقصر من 12 قسماً توصل الزائر إلى الطلب أسرع",
+    "dar": "صفحة هبوط كاملة من 14 قسماً بترتيب وواجهة مختلفين",
     "ten": "Mukhayyam template",
-    "den": "A shorter page with 12 sections that gets visitors to the order faster"
+    "den": "A full 14-section landing page with a different hero and order"
    },
    {
     "f": "camping-4.jpg",
@@ -196,7 +196,7 @@
   "ar": "مجموعة الشموع المعطّرة",
   "items": [
    {
-    "f": "candles-1.jpg",
+    "f": "candles-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة الشموع المعطّرة على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -244,7 +244,7 @@
   "ar": "مجموعة المنظفات",
   "items": [
    {
-    "f": "cleaning-1.jpg",
+    "f": "cleaning-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة المنظفات على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -292,7 +292,7 @@
   "ar": "مجموعة القهوة",
   "items": [
    {
-    "f": "coffee-1.jpg",
+    "f": "coffee-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة القهوة على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -340,7 +340,7 @@
   "ar": "مجموعة التمور",
   "items": [
    {
-    "f": "dates-1.jpg",
+    "f": "dates-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة التمور على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -356,9 +356,9 @@
    {
     "f": "dates-3.jpg",
     "tar": "قالب الموسم",
-    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "dar": "صفحة هبوط كاملة من 14 قسماً بترتيب وواجهة مختلفين",
     "ten": "Mawsim template",
-    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+    "den": "A full 14-section landing page with a different hero and order"
    },
    {
     "f": "dates-4.jpg",
@@ -388,7 +388,7 @@
   "ar": "مجموعة معدات الصيد",
   "items": [
    {
-    "f": "fishing-1.jpg",
+    "f": "fishing-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة معدات الصيد على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -436,7 +436,7 @@
   "ar": "مجموعة الورد",
   "items": [
    {
-    "f": "flowers-1.jpg",
+    "f": "flowers-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة الورد على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -484,7 +484,7 @@
   "ar": "مجموعة الأثاث",
   "items": [
    {
-    "f": "furniture-1.jpg",
+    "f": "furniture-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة الأثاث على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -532,7 +532,7 @@
   "ar": "مجموعة الألعاب الإلكترونية",
   "items": [
    {
-    "f": "gaming-1.jpg",
+    "f": "gaming-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة الألعاب الإلكترونية على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -580,7 +580,7 @@
   "ar": "مجموعة العناية بالرجل",
   "items": [
    {
-    "f": "grooming-1.jpg",
+    "f": "grooming-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة العناية بالرجل على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -596,9 +596,9 @@
    {
     "f": "grooming-3.jpg",
     "tar": "قالب صالون",
-    "dar": "صفحة أقصر من 11 قسماً توصل الزائر إلى الطلب أسرع",
+    "dar": "صفحة هبوط كاملة من 14 قسماً بترتيب وواجهة مختلفين",
     "ten": "Salon template",
-    "den": "A shorter page with 11 sections that gets visitors to the order faster"
+    "den": "A full 14-section landing page with a different hero and order"
    },
    {
     "f": "grooming-4.jpg",
@@ -628,7 +628,7 @@
   "ar": "مجموعة العسل",
   "items": [
    {
-    "f": "honey-1.jpg",
+    "f": "honey-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة العسل على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -676,7 +676,7 @@
   "ar": "مجموعة حقائب السفر",
   "items": [
    {
-    "f": "luggage-1.jpg",
+    "f": "luggage-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة حقائب السفر على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -724,7 +724,7 @@
   "ar": "مجموعة الملاحم واللحوم",
   "items": [
    {
-    "f": "meat-1.jpg",
+    "f": "meat-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة الملاحم واللحوم على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -772,7 +772,7 @@
   "ar": "مجموعة إكسسوارات الجوال",
   "items": [
    {
-    "f": "mobile-1.jpg",
+    "f": "mobile-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة إكسسوارات الجوال على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -820,7 +820,7 @@
   "ar": "مجموعة الآلات الموسيقية",
   "items": [
    {
-    "f": "music-1.jpg",
+    "f": "music-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة الآلات الموسيقية على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -868,7 +868,7 @@
   "ar": "مجموعات العبايات",
   "items": [
    {
-    "f": "nasaq-1.jpg",
+    "f": "nasaq-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعات العبايات على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -916,7 +916,7 @@
   "ar": "مجموعة العطور",
   "items": [
    {
-    "f": "perfume-1.jpg",
+    "f": "perfume-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة العطور على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -964,7 +964,7 @@
   "ar": "مجموعة الطباعة حسب الطلب",
   "items": [
    {
-    "f": "prints-1.jpg",
+    "f": "prints-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة الطباعة حسب الطلب على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -1012,7 +1012,7 @@
   "ar": "مجموعة ساجي",
   "items": [
    {
-    "f": "saji-1.jpg",
+    "f": "saji-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة ساجي على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -1060,7 +1060,7 @@
   "ar": "مجموعة المراتب والنوم",
   "items": [
    {
-    "f": "sleep-1.jpg",
+    "f": "sleep-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة المراتب والنوم على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -1108,7 +1108,7 @@
   "ar": "مجموعة البهارات والعطارة",
   "items": [
    {
-    "f": "spices-1.jpg",
+    "f": "spices-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة البهارات والعطارة على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -1156,7 +1156,7 @@
   "ar": "مجموعة الرياضة",
   "items": [
    {
-    "f": "sports-1.jpg",
+    "f": "sports-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة الرياضة على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -1172,9 +1172,9 @@
    {
     "f": "sports-3.jpg",
     "tar": "قالب خطة",
-    "dar": "صفحة أقصر من 10 أقسام توصل الزائر إلى الطلب أسرع",
+    "dar": "صفحة هبوط كاملة من 14 قسماً بترتيب وواجهة مختلفين",
     "ten": "Khutta template",
-    "den": "A shorter page with 10 sections that gets visitors to the order faster"
+    "den": "A full 14-section landing page with a different hero and order"
    },
    {
     "f": "sports-4.jpg",
@@ -1193,7 +1193,7 @@
    {
     "f": "sports-6.jpg",
     "tar": "أقسام مميزة",
-    "dar": "شبكة المنتجات، حاسبة الخطة، التكرار الأخير",
+    "dar": "شبكة المنتجات، حاسبة الخطة، النتائج والآراء",
     "ten": "Featured sections",
     "den": "Three sections made for this collection"
    }
@@ -1204,7 +1204,7 @@
   "ar": "مجموعة القرطاسية",
   "items": [
    {
-    "f": "stationery-1.jpg",
+    "f": "stationery-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة القرطاسية على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -1252,7 +1252,7 @@
   "ar": "مجموعة الشاي",
   "items": [
    {
-    "f": "tea-1.jpg",
+    "f": "tea-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة الشاي على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
@@ -1300,7 +1300,7 @@
   "ar": "مجموعة الساعات",
   "items": [
    {
-    "f": "watches-1.jpg",
+    "f": "watches-1.webp",
     "tar": "غلاف المجموعة",
     "dar": "صفحات مجموعة الساعات على الكمبيوتر والجوال والتابلت",
     "ten": "Collection cover",
